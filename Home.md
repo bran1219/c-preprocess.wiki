@@ -1,6 +1,7 @@
 Welcome to the mycpp wiki!
 
 1. perl mycpp.pl *.[ch] を実行すると、decomment/ deifdef/ structs/ の各フォルダにコメント削除したコード#ifedf処理したコード、構造体を抽出したコードを出力します
+
 2. ./execflow.sh deifdef/*.[ch] を実行すると下記のファイルを出力します
 * tmp.txt --- cflow 結果
 * tmpError.txt --- cflow エラー
@@ -10,3 +11,6 @@ Welcome to the mycpp wiki!
 * structsmydot.txt --- 構造体の関係をdot言語にしたファイル
 * tmpmydot.txt.svg --- tmpmydot.txt を dot言語からsvg画像にしたファイル
 * structsmydot.txt.svg --- structsmydot.txt を dot言語からsvg画像にしたファイル 
+
+3. htmファイルに、jQuery, jQuery-UI, svgCont.js をインクルードするとsvg画像に対していくつかの操作ができます
+* ex. sqlite3.htm
