@@ -1,6 +1,6 @@
-Welcome to the mycpp wiki!
+Welcome to the c-preprocess wiki!
 
-1. perl mycpp.pl *.[ch] を実行すると、decomment/ deifdef/ structs/ の各フォルダにコメント削除したコード#ifedf処理したコード、構造体を抽出したコードを出力します
+1. perl mycpp.pl *.[ch] を実行すると、comment/ decomment/ deifdef/ structs/ の各フォルダにコメントを抽出した結果、コメント削除したコード、#ifedf処理したコード、構造体を抽出したコードを出力します
 
 2. ./execflow.sh deifdef/*.[ch] を実行すると下記のファイルを出力します
 * tmp.txt --- cflow 結果
